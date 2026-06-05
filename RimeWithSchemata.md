@@ -1,6 +1,6 @@
 # Rime 输入方案设计书
 
-- [Rime with Schemata](#rime-with-schemata)
+- [带配置方案的 Rime](#带配置方案的-rime)
 - [Rime 输入方案](#rime-输入方案)
   - [Rime 是什么](#rime-是什么)
   - [Rime 输入方案又是什么](#rime-输入方案又是什么)
@@ -43,7 +43,7 @@
 - [东风破](#东风破)
 
 
-# Rime with Schemata
+# 带配置方案的 Rime
 
 Rime 输入方案创作者的第一本参考书
 
