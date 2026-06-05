@@ -290,7 +290,7 @@ engine:                    # 输入引擎设置，即挂接组件的「处方」
 
 ```yaml
 - fluid_editor      # ※ 句式编辑器，用于以空格断词、回车上屏的【注音】、【语句流】等输入方案，替换 express_editor，也可以写作 fluency_editor
-- chord_composer    # ※ 和弦作曲家或曰并击处理器，用于【宫保拼音】等多键并击的输入方案
+- chord_composer    # ※ 并击处理器，用于【宫保拼音】等多键并击的输入方案
 - table_translator  # ※ 码表翻译器，用于仓颉、五笔等基于码表的输入方案，替换 script_translator
 ```
 
